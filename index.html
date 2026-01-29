@@ -1,0 +1,151 @@
+<!-- 1742815434807 -->
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>The cube</title>
+  <meta name="viewport" content="width=device-width,height=device-height,user-scalable=no,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0"><link rel="stylesheet" href="./style.css">
+
+</head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+<!--main UI-->
+<div class="ui">
+  <!--background-->
+  <div class="main_background"></div>
+  <!--game properties-->
+  <div class="main_game"></div>
+
+  <div class="ui__texts">
+    <h1 class="text text--title">
+      <!--title-->
+      <span>THE</span>
+      <span>CUBE</span>
+    </h1>
+    <div class="text text--note">
+      <!--down text-->
+      Double tap to start
+    </div>
+    <div class="text text--timer">
+      <!--timer-->
+      0:00
+    </div>
+    <div class="text text--complete">
+      <span>Complete!</span>
+    </div>
+    <div class="text text--best-time">
+      <icon trophy></icon>
+      <span>Best Time!</span>
+    </div>
+  </div>
+
+  <div class="ui__prefs">
+    <range name="size" title="Cube Size" list="2,3,4,5"></range>
+    <range name="flip" title="Flip Type" list="Swift&nbsp;,Smooth,Bounce"></range>
+    <range name="scramble" title="Scramble Length" list="20,25,30"></range>
+    <range name="fov" title="Camera Angle" list="Ortographic,Perspective"></range>
+    <range name="theme" title="Color Scheme" list="Cube,Erno,Dust,Camo,Rain"></range>
+  </div>
+
+  <div class="ui__theme">
+    <range name="hue" title="Hue" color></range>
+    <range name="saturation" title="Saturation" color></range>
+    <range name="lightness" title="Lightness" color></range>
+  </div>
+
+  <div class="ui__stats">
+    <div class="stats" name="cube-size">
+      <i>Cube:</i><b>3x3x3</b>
+    </div>
+    <div class="stats" name="total-solves">
+      <i>Total solves:</i><b>-</b>
+    </div>
+    <div class="stats" name="best-time">
+      <i>Best time:</i><b>-</b>
+    </div>
+    <div class="stats" name="worst-time">
+      <i>Worst time:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-5">
+      <i>Average of 5:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-12">
+      <i>Average of 12:</i><b>-</b>
+    </div>
+    <div class="stats" name="average-25">
+      <i>Average of 25:</i><b>-</b>
+    </div>
+  </div>
+
+  <div class="ui__buttons">
+    <button class="btn btn--bl btn--stats">
+      <script type="text/javascript" style="display:none">
+//<![CDATA[
+window.__mirage2 = {petok:"65862dbceab39c7d680c07ef57ab12140fd06967-1634422401-31536000"};
+//]]>
+</script>
+<script type="text/javascript" src="https://ajax.cloudflare.com/cdn-cgi/scripts/04b3eb47/cloudflare-static/mirage2.min.js"></script>
+<img data-cfsrc="assets/img/trophy.png" width="50px" height="50px;" style="display:none;visibility:hidden;"><noscript><img src="assets/img/trophy.png" width="50px" height="50px;"></noscript>
+    </button>
+    <button class="btn btn--br btn--prefs">
+      <img data-cfsrc="assets/img/setting.png" width="50px" height="50px;" style="display:none;visibility:hidden;"><noscript><img src="assets/img/setting.png" width="50px" height="50px;"></noscript>
+    </button>
+    <button class="btn btn--bl btn--back">
+      <img data-cfsrc="assets/img/back.png" width="50px" height="50px;" style="display:none;visibility:hidden;"><noscript><img src="assets/img/back.png" width="50px" height="50px;"></noscript>
+    </button>
+    <button class="btn btn--br btn--theme">
+      <img data-cfsrc="assets/img/theme.png" width="50px" height="50px;" style="display:none;visibility:hidden;"><noscript><img src="assets/img/theme.png" width="50px" height="50px;"></noscript>
+    </button>
+    <button class="btn btn--br btn--reset">
+      <img data-cfsrc="assets/img/reset.png" width="50px" height="50px;" style="display:none;visibility:hidden;"><noscript><img src="assets/img/reset.png" width="50px" height="50px;"></noscript>
+    </button>
+  </div>
+</div>
+<!-- partial -->
+  <script src='assets/js/dimension.js'></script><script  src="./script.js"></script>
+  <script type="text/javascript">
+      window.SDK_OPTIONS = {
+        gameId: "9muvnnlb0uc2lile780euxlhm5u5c15m",
+        onEvent: function (a) {
+                  switch (a.name) {
+            case "SDK_GAME_PAUSE":
+               // pause game logic / mute audio
+               window.egret && window.egret.ticker.pause();
+               break;
+            case "SDK_GAME_START":
+               // advertisement done, resume game logic and unmute audio
+               window.egret && window.egret.ticker.resume();
+               break;
+            case "SDK_READY":
+               // when sdk is ready
+               break;
+          }
+        },
+      };
+      (function (a, b, c) {
+        var d = a.getElementsByTagName(b)[0];
+        a.getElementById(c) ||
+          ((a = a.createElement(b)),
+          (a.id = c),
+          (a.src = "./patch/gamemonetize/sdk.js?https://api.gamemonetize.com/sdk.js"),
+          d.parentNode.insertBefore(a, d));
+      })(document, "script", "gamemonetize-sdk");  
+           setTimeout(function() {
+    sdk.showBanner();
+    }, 3000);
+     
+     window.setInterval(function(){
+sdk.showBanner();
+}, 90000);
+    </script>
+
+
+<script>
+(function (a, b, c) {
+   var d = a.getElementsByTagName(b)[0];
+   a.getElementById(c) || (a = a.createElement(b), a.id = c, a.src = "./patch/gamemonetize/sdk_preload.js?https://api.gamemonetize.com/sdk_preload.js?v=" + Date.now(), d.parentNode.insertBefore(a, d))
+})(document, "script", "gamemonetize-preload-api");
+</script>
+
+
+</body>
+</html>
